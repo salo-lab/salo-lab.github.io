@@ -1,7 +1,7 @@
 ---
 id: alumni
 name: Alumni
-position: 99
+position: 101
 image: ../images/member-placeholder.svg
 role: open-position
 affiliation: 
