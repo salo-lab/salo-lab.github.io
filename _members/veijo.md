@@ -23,4 +23,4 @@ Veijo is fascinated by how lipid flux and membrane dynamics collaborate to shape
 the organelle architectures that underlie cellular function. His lab uses
 integrative structural and cell biology approaches to uncover these mechanisms.
 
-In his free time, he enjoys playing laser tag and spending time with his family.
+In his free time, he enjoys playing laser tag and spending time with his family..
