@@ -1,6 +1,6 @@
 ---
 name: Alumni
-position: 12
+position: 9
 image: ../images/member-placeholder.svg
 role: alumni
 affiliation: 
