@@ -3,7 +3,7 @@ id: alumni
 name: Alumni
 position: 12
 image: ../images/member-placeholder.svg
-role: open-position
+role: alumni
 affiliation: 
 ---
 
