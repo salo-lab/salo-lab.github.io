@@ -1,5 +1,4 @@
 ---
-id: alumni
 name: Alumni
 position: 12
 image: ../images/member-placeholder.svg
@@ -7,4 +6,4 @@ role: alumni
 affiliation: 
 ---
 
-Carolin Jeske (Erasmus exhange 2026, UH). Next stop: Masters in Uni Münster. 
+Carolin Jeske (Erasmus exhange 2026, UH). Next stop: Masters in Uni Münster
